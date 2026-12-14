@@ -3,6 +3,14 @@
     <channel>
         <title>Hive</title>
         <item>
+      <title>Hive 5.1.0</title>
+      <description>Hive has moved to a new desktop app. Start with a fresh workspace. Your previous Hive data stays on disk.</description>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>5.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Ajanth/hive-public/releases/download/v5.1.0/Hive-5.1.0-universal.dmg" length="263172472" type="application/octet-stream" sparkle:edSignature="HHd4ne0HQOgEr7fgWJ5G5XqZiI6QRhXYIrBz/nU4E/TfyqarXyFpNfMGcblBjVEYMNPkHl9xIEAVbVefsraBAA=="/>
+    </item>
+        <item>
       <title>Hive 5.0.3</title>
       <description>Hive has moved to a new desktop app. Start with a fresh workspace. Your previous Hive data stays on disk.</description>
       <sparkle:version>69</sparkle:version>
